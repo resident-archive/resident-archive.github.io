@@ -21,7 +21,7 @@ let o = {
 
             // Update meta description
             document.head.querySelector("[name~=description][content]").content += `
-                ${json['total_spotify_songs'].slice(0, -3)}k songs in ${json['total_playlists']} playlists.`;
+                ${Math.floor(json['total_spotify_songs'] / 1000)}k songs in ${json['total_playlists']} playlists.`;
             }
         );
     }
