@@ -2,7 +2,7 @@ let o = {
     loadData: () => {
         $.getJSON(
             // Generated in
-            // https://github.com/stephanebruckert/resident-archive/blob/master/functions/to-spotify/main.py#L398
+            // https://github.com/resident-archive/core/blob/master/functions/to-spotify/ra_sync/store.py
             "https://s3-eu-west-1.amazonaws.com/resident-archive/ra-stats.json",
             (json) => {
             // Embed Spotify track
@@ -14,6 +14,9 @@ let o = {
             document.getElementById("total-spotify-songs").innerHTML = json['total_spotify_songs'].toLocaleString();
             document.getElementById("total-playlists").innerHTML = json['total_playlists'];
             document.getElementById("ratio-ra-spotify").innerHTML = parseFloat(json['ratio_ra_spotify']).toFixed(2);
+            if (json['spotify_followers']) {
+                document.getElementById("spotify-followers").innerHTML = json['spotify_followers'].toLocaleString();
+            }
 
             // Time
             const timeAgo = moment.unix(json['spotify_last_find_time']).fromNow();
@@ -27,4 +30,9 @@ let o = {
     }
 }
 
-$(function() { o.loadData(); });
+$(function() {
+    o.loadData();
+    $.getJSON("https://api.github.com/repos/resident-archive/core", (json) => {
+        document.getElementById("github-stars").innerHTML = json['stargazers_count'].toLocaleString();
+    });
+});
