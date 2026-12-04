@@ -8,6 +8,11 @@ let o = {
             // Embed Spotify track
             const spotifyId = json['spotify_last_uri'].replace('spotify:track:', '');
             document.getElementById("last-song").src = "https://open.spotify.com/embed/track/" + spotifyId;
+            if (json['spotify_last_name']) {
+                const name = document.getElementById("last-song-name");
+                name.textContent = json['spotify_last_name'];
+                name.href = "https://open.spotify.com/track/" + spotifyId;
+            }
 
             // Numbers
             document.getElementById("total-ra-songs").innerHTML = json['total_ra_songs'].toLocaleString();
