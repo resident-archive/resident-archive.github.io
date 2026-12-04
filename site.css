@@ -88,7 +88,7 @@ svg.fa-chart-line {
 }
 
 /* same height and corners as the Buy Me a Coffee button. Split buttons:
-   the label opens the profile, the count its followers; neither follows */
+   both halves open the profile or repo page (follower lists need a login); neither follows */
 .footer > a, .chip {
   display: inline-block;
   vertical-align: middle;
