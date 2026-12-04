@@ -87,12 +87,17 @@ svg.fa-chart-line {
   text-align: center;
 }
 
-/* same height and corners as the Buy Me a Coffee button */
-.footer a {
+/* same height and corners as the Buy Me a Coffee button. Split buttons:
+   the label opens the profile, the count its followers; neither follows */
+.footer > a, .chip {
   display: inline-block;
   vertical-align: middle;
   margin: 4px;
+}
+
+.footer a {
   text-decoration: none;
+  color: inherit;
 }
 
 .chip-coffee {
@@ -102,14 +107,21 @@ svg.fa-chart-line {
 }
 
 .chip {
+  display: inline-flex;
   height: 30px;
-  box-sizing: border-box;
-  padding: 0 10px;
   border-radius: 4px;
+  overflow: hidden;
   font-size: 13px;
-  font-weight: bold;
   line-height: 30px;
   white-space: nowrap;
+}
+
+.chip a {
+  padding: 0 10px;
+}
+
+.chip-label {
+  font-weight: bold;
 }
 
 .chip svg {
@@ -120,8 +132,12 @@ svg.fa-chart-line {
 }
 
 .chip-count {
-  margin-left: 2px;
-  font-weight: normal;
+  border-left: 1px solid rgba(127, 127, 127, 0.45);
+  background: rgba(127, 127, 127, 0.18);
+}
+
+.chip a:hover {
+  background: rgba(127, 127, 127, 0.3);
 }
 
 .chip-x { background: black; color: white; }
@@ -138,8 +154,9 @@ svg.fa-chart-line {
   .last-song { padding-top: 21px; }
   .last-song iframe { width: 210px; height: 266px; }
   a.resident, span.resident { overflow-wrap: anywhere; }
-  .footer a { margin: 3px; }
+  .footer > a, .chip { margin: 3px; }
   .chip-coffee, .chip { height: 21px; }
-  .chip { padding: 0 7px; border-radius: 3px; font-size: 9px; line-height: 21px; }
+  .chip { border-radius: 3px; font-size: 9px; line-height: 21px; }
+  .chip a { padding: 0 7px; }
   .chip svg { width: 11px; height: 11px; margin-right: 4px; vertical-align: -1px; }
 }
