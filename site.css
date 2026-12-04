@@ -147,12 +147,14 @@ svg.fa-chart-line {
 /* phones: normal zoom (initial-scale=1) at the size the old 0.7 zoom gave */
 @media (max-width: 640px) {
   body { font-size: 11.2px; }
+  .site-content, .footer { width: auto; margin: 0 20px; }
   .site-content { padding-top: 70px; padding-bottom: 28px; }
   p { padding: 28px 0; }
   svg.fa-chart-line { top: 3px; width: 13px; }
   .last-updated { font-size: 9px; }
   .last-song { padding-top: 21px; }
-  .last-song iframe { width: 210px; height: 266px; }
+  /* Spotify's compact player: its tall one crops below 300px wide */
+  .last-song iframe { width: 100%; height: 152px; }
   a.resident, span.resident { overflow-wrap: anywhere; }
   .footer > a, .chip { margin: 3px; }
   .chip-coffee, .chip { height: 21px; }
