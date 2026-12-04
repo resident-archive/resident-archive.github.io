@@ -62,7 +62,3 @@ A full year spans several playlists because Spotify caps a playlist at 11,000 tr
 - [RA: 2020](https://open.spotify.com/playlist/5RIbzhG2QqdkaP24iXLnZX)
 - [RA: 2020 (2)](https://open.spotify.com/playlist/5yPuUW6GdImJQRXzREfhcB)
 - [RA: 2021](https://open.spotify.com/playlist/45nbZXtSKNHlTvN4qJKULq)
-
-## Optional
-
-- [Privacy policy](https://residentarchive.com/privacy_policy.html)
