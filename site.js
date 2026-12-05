@@ -9,9 +9,13 @@ let o = {
             const spotifyId = json['spotify_last_uri'].replace('spotify:track:', '');
             document.getElementById("last-song").src = "https://open.spotify.com/embed/track/" + spotifyId;
             if (json['spotify_last_name']) {
+                // 'Artist, Artist - Title' (sync.py); titles can contain ' - ', artists don't
+                const full = json['spotify_last_name'];
+                const cut = full.indexOf(' - ');
                 const name = document.getElementById("last-song-name");
-                name.textContent = json['spotify_last_name'];
+                name.textContent = cut > 0 ? full.slice(cut + 3) : full;
                 name.href = "https://open.spotify.com/track/" + spotifyId;
+                document.getElementById("last-song-artists").textContent = cut > 0 ? full.slice(0, cut) : '';
             }
 
             // Numbers

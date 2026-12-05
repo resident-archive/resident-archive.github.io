@@ -13,6 +13,26 @@ Live totals (RA tracks, tracks on Spotify, ratio, last track found): https://s3-
 - [Source code](https://github.com/resident-archive/core): the sync job, matcher and data pipeline
 - [X / Twitter](https://x.com/ResidentArchive)
 
+## Years
+
+One recap page per year: top artists, breakthrough artists, remix share and random picks.
+
+- [RA: 2006 in review](https://residentarchive.com/2006/)
+- [RA: 2007 in review](https://residentarchive.com/2007/)
+- [RA: 2008 in review](https://residentarchive.com/2008/)
+- [RA: 2009 in review](https://residentarchive.com/2009/)
+- [RA: 2010 in review](https://residentarchive.com/2010/)
+- [RA: 2011 in review](https://residentarchive.com/2011/)
+- [RA: 2012 in review](https://residentarchive.com/2012/)
+- [RA: 2013 in review](https://residentarchive.com/2013/)
+- [RA: 2014 in review](https://residentarchive.com/2014/)
+- [RA: 2015 in review](https://residentarchive.com/2015/)
+- [RA: 2016 in review](https://residentarchive.com/2016/)
+- [RA: 2017 in review](https://residentarchive.com/2017/)
+- [RA: 2018 in review](https://residentarchive.com/2018/)
+- [RA: 2019 in review](https://residentarchive.com/2019/)
+- [RA: 2020 in review](https://residentarchive.com/2020/)
+
 ## Playlists
 
 A full year spans several playlists because Spotify caps a playlist at 11,000 tracks.

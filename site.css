@@ -65,6 +65,13 @@ span.spotify {
   overflow-wrap: anywhere;
 }
 
+#last-song-artists {
+  display: inline-block;
+  margin-top: 4px;
+  color: #9a9ca3;
+  overflow-wrap: anywhere;
+}
+
 svg.fa-chart-line {
   position: relative;
   top: 4px;
@@ -150,21 +157,48 @@ svg.fa-chart-line {
 .chip-spotify { background: #1DB954; color: black; }
 .chip-github { background: #f6f8fa; color: #24292f; }
 
+/* homepage year links and the year recap pages (utils/year-pages) */
+/* year banner across the top of every page; the GitHub corner covers its right end */
+.years-banner {
+  display: flex; align-items: center; gap: 4px;
+  padding: 8px 88px; background-color: black; font-size: 0.9em;
+  white-space: nowrap; overflow-x: auto;
+}
+.years-banner span { color: #9a9ca3; margin: 0 10px 0 auto; }
+.years-banner a:last-child { margin-right: auto; }  /* centred, but scrolls from the start when too wide */
+.years-banner a { color: white; padding: 2px 6px; text-decoration: none; }
+.years-banner a:hover, .years-banner a[aria-current] { background-color: white; color: black; }
+.crumbs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.pager a + a { margin-left: 16px; }
+.crumbs a, .years-nav a { color: white; }
+.recap .playlists { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.recap .playlists li { margin: 0; }
+.recap .playlists a { display: inline-block; padding: 3px 7px; }
+.recap p { padding: 0 0 16px; }
+.recap h2 { margin: 32px 0 12px; font-size: 1.2em; }
+.recap ol, .recap ul { margin: 0; padding-left: 1.8em; }
+.recap li { margin: 4px 0; }
+.recap .count, .recap .note { color: #9a9ca3; }
+.recap p.note { padding: 0 0 8px; }
+.recap .tracks a { overflow-wrap: anywhere; }
+.years-nav { display: flex; gap: 24px; margin-top: 48px; }
+
 /* phones: normal zoom (initial-scale=1) at the size the old 0.7 zoom gave */
 @media (max-width: 640px) {
+  .years-banner { padding: 8px 88px 8px 20px; font-size: 11px; }
   body { font-size: 11.2px; }
   .site-content, .footer { width: auto; margin: 0 20px; }
   .site-content { padding-top: 70px; padding-bottom: 28px; }
   p { padding: 28px 0; }
   svg.fa-chart-line { top: 3px; width: 13px; }
-  .last-updated { font-size: 9px; }
+  .last-updated { font-size: 11px; }
   .last-song { padding-top: 21px; }
   /* Spotify's compact player: its tall one crops below 300px wide */
   .last-song iframe { width: 100%; height: 152px; }
   a.resident, span.resident { overflow-wrap: anywhere; }
   .footer > a, .chip { margin: 3px; }
   .chip-coffee, .chip { height: 21px; }
-  .chip { border-radius: 3px; font-size: 9px; line-height: 21px; }
+  .chip { border-radius: 3px; font-size: 11px; line-height: 23px; }
   .chip a { padding: 0 7px; }
   .chip svg { width: 11px; height: 11px; margin-right: 4px; vertical-align: -1px; }
 }
