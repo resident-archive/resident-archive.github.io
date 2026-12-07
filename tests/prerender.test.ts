@@ -72,3 +72,11 @@ it('lists every year and playlist in llms.txt', () => {
   expect(text.match(/open\.spotify\.com\/playlist\//g)).toHaveLength(47)
   expect(text.indexOf('## Years')).toBeLessThan(text.indexOf('## Playlists'))
 })
+
+it('fills the template literally, even with $ patterns in names', async () => {
+  const { fillTemplate } = await import('../src/entry-server')
+  const html = fillTemplate('<head><!--head--></head><div><!--app--></div><script><!--data--></script>', {
+    head: '<title>$&</title>', app: "Money $$ $' $`", data: '{"a":"$$"}',
+  })
+  expect(html).toBe('<head><title>$&</title></head><div>Money $$ $\' $`</div><script>{"a":"$$"}</script>')
+})

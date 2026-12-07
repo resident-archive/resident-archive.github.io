@@ -5,6 +5,8 @@ import { SITE, headHtml, homeHead, notFoundHead, scriptJson, yearHead, type Head
 import type { PageData, Stats, YearData } from './lib/types'
 import { YEARS, loadYear } from './lib/years'
 
+export { fillTemplate } from './lib/template'
+
 // Every year in the cache before rendering, so no page suspends
 export const years: YearData[] = await Promise.all(YEARS.map((y) => loadYear(y.year)))
 

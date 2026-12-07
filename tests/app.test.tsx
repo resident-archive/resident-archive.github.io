@@ -37,3 +37,35 @@ it('shows names as text, never as markup', async () => {
   expect(document.querySelector('main b')).toBeNull()
   seedYear(real)
 })
+
+it('hydrates the prerendered 404 page at any address without a mismatch', async () => {
+  const { renderToString } = await import('react-dom/server')
+  const { hydrateRoot } = await import('react-dom/client')
+  const { StaticRouter } = await import('react-router')
+  const { act } = await import('react')
+  const data = { stats, stars: 18 }
+  const container = document.createElement('div')
+  container.innerHTML = renderToString(<StaticRouter location="/404.html"><App data={data} /></StaticRouter>)
+  document.body.appendChild(container)
+  const errors: unknown[] = []
+  await act(async () => {
+    hydrateRoot(container, <MemoryRouter initialEntries={['/nope/deeper']}><App data={data} /></MemoryRouter>, {
+      onRecoverableError: (e) => errors.push(e),
+    })
+  })
+  expect(errors).toEqual([])
+  expect(container.textContent).toContain('/nope/deeper')
+  container.remove()
+})
+
+it('swaps noindex for a canonical when leaving the not-found page', async () => {
+  seedYear(await loadYear(2017))
+  document.head.innerHTML = '<meta property="og:type" content="website">' // as prerendered
+  at('/nope')
+  expect(document.head.querySelector('meta[name="robots"]')).toBeTruthy()
+  fireEvent.click(screen.getAllByRole('link', { name: '2017' })[0])
+  await screen.findByRole('heading', { level: 1, name: 'RA: 2017 in review' })
+  expect(document.head.querySelector('meta[name="robots"]')).toBeNull()
+  expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe('https://residentarchive.com/2017/')
+  expect(document.head.querySelector('meta[property="og:type"]')?.getAttribute('content')).toBe('article')
+})

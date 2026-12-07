@@ -17,20 +17,20 @@ const fetchJson = async (url) => {
 const orElse = (promise, fallback, what) =>
   promise.catch((err) => (console.warn(`prerender: ${what} unavailable (${err.message}), using the snapshot`), fallback))
 
-const { render, routes, sitemap, llms } = await import(pathToFileURL(join(ssr, 'entry-server.js')).href)
+const { render, routes, sitemap, llms, fillTemplate } = await import(pathToFileURL(join(ssr, 'entry-server.js')).href)
 const snapshot = JSON.parse(await readFile(join(root, 'src/data/stats.json'), 'utf8'))
 const stats = await orElse(fetchJson('https://s3-eu-west-1.amazonaws.com/resident-archive/ra-stats.json'), snapshot, 'ra-stats.json')
 const stars = await orElse(fetchJson('https://api.github.com/repos/resident-archive/core').then((r) => r.stargazers_count), 18, 'GitHub stars')
 
-// The Latin subset of Source Code Pro is on every page: fetch it with the HTML, not after the CSS
-const font = (await readdir(join(dist, 'assets'))).find((f) => /^source-code-pro-latin-wght/.test(f))
+// The Latin subsets of both fonts are on every page: fetch them with the HTML, not after the CSS
+const assets = await readdir(join(dist, 'assets'))
+const fonts = [/^archivo-latin-wdth-normal/, /^source-code-pro-latin-wght/].map((re) => assets.find((f) => re.test(f)))
 const template = (await readFile(join(dist, 'index.html'), 'utf8')).replace(
   '<!--head-->',
-  `<!--head-->\n    <link rel="preload" href="/assets/${font}" as="font" type="font/woff2" crossorigin>`,
+  ['<!--head-->', ...fonts.map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin>`)].join('\n    '),
 )
 for (const url of routes) {
-  const { head, app, data } = render(url, stats, stars)
-  const html = template.replace('<!--head-->', head).replace('<!--app-->', app).replace('<!--data-->', data)
+  const html = fillTemplate(template, render(url, stats, stars))
   const file = url.endsWith('.html') ? join(dist, url) : join(dist, url, 'index.html')
   await mkdir(dirname(file), { recursive: true })
   await writeFile(file, html)

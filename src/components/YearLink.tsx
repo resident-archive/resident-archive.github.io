@@ -12,7 +12,11 @@ export function YearLink({ year, current, children, ...rest }: Props) {
   const onClick = (e: MouseEvent<HTMLAnchorElement>) => {
     if (cachedYear(year) || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
     e.preventDefault()
-    loadYear(year).then(() => navigate(to), () => (window.location.href = to))
+    const root = document.documentElement
+    root.dataset.loading = ''
+    loadYear(year)
+      .then(() => navigate(to), () => (window.location.href = to))
+      .finally(() => delete root.dataset.loading)
   }
   return (
     <Link to={to} aria-current={current ? 'page' : undefined} onMouseEnter={preload} onFocus={preload} onClick={onClick} {...rest}>

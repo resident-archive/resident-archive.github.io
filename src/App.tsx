@@ -1,4 +1,3 @@
-import { Suspense } from 'react'
 import { Route, Routes } from 'react-router'
 import { Layout } from './components/Layout'
 import { LiveProvider } from './lib/live'
@@ -13,7 +12,7 @@ export function App({ data }: { data: PageData }) {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
-          <Route path=":year" element={<Suspense fallback={<p className="loading">Loading…</p>}><YearRoute /></Suspense>} />
+          <Route path=":year" element={<YearRoute />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

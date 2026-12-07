@@ -101,8 +101,19 @@ export function applyHead(h: Head) {
   const url = `${SITE}${h.path}`
   const set = (selector: string, attr: string, value: string) => document.head.querySelector(selector)?.setAttribute(attr, value)
   set('meta[name="description"]', 'content', h.description)
-  set('link[rel="canonical"]', 'href', url)
   set('meta[property="og:title"]', 'content', h.ogTitle)
+  set('meta[property="og:type"]', 'content', h.ogType)
+  // the 404 page is noindex with no canonical; every other page the reverse
+  const robots = document.head.querySelector('meta[name="robots"]')
+  let canonical = document.head.querySelector('link[rel="canonical"]')
+  if (h.noindex) {
+    canonical?.remove()
+    if (!robots) document.head.append(Object.assign(document.createElement('meta'), { name: 'robots', content: 'noindex' }))
+  } else {
+    robots?.remove()
+    if (!canonical) document.head.append((canonical = Object.assign(document.createElement('link'), { rel: 'canonical' })))
+    canonical.setAttribute('href', url)
+  }
   set('meta[property="og:url"]', 'content', url)
   set('meta[property="og:description"]', 'content', h.description)
 }
