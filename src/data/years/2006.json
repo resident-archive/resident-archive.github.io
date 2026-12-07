@@ -1,0 +1,326 @@
+{
+ "year": 2006,
+ "total": 1253,
+ "onSpotify": 559,
+ "folded": 0,
+ "playlists": [
+  {
+   "name": "RA: 2006",
+   "id": "5TXIEzkyGCz1mRMfg73wCq"
+  }
+ ],
+ "topArtists": [
+  {
+   "name": "Casseopaya",
+   "count": 46
+  },
+  {
+   "name": "Gene Farris",
+   "count": 20
+  },
+  {
+   "name": "Moodymann",
+   "count": 16
+  },
+  {
+   "name": "Exos",
+   "count": 14
+  },
+  {
+   "name": "Mike Parker",
+   "count": 13
+  },
+  {
+   "name": "Anthill Mob",
+   "count": 10
+  },
+  {
+   "name": "Dj Bouto",
+   "count": 10
+  },
+  {
+   "name": "Jerome Sydenham",
+   "count": 10
+  },
+  {
+   "name": "Duplex",
+   "count": 9
+  },
+  {
+   "name": "Eddie Richards",
+   "count": 9
+  },
+  {
+   "name": "Soundstream",
+   "count": 9
+  },
+  {
+   "name": "Telepopmusik",
+   "count": 9
+  },
+  {
+   "name": "Todd Terry",
+   "count": 9
+  },
+  {
+   "name": "Thomas Schumacher",
+   "count": 7
+  },
+  {
+   "name": "Ferrer & Sydenham Inc.",
+   "count": 6
+  },
+  {
+   "name": "Justus Kohncke",
+   "count": 6
+  },
+  {
+   "name": "Kerri Chandler",
+   "count": 6
+  },
+  {
+   "name": "Marc Houle",
+   "count": 6
+  },
+  {
+   "name": "Booka Shade",
+   "count": 5
+  },
+  {
+   "name": "Chloé",
+   "count": 5
+  }
+ ],
+ "breakthroughs": [],
+ "remixShare": 23.6,
+ "remixShareBefore": null,
+ "picks": [
+  {
+   "name": "Paper Music - Downtime",
+   "spotify": "521Hy62IMUqHz95W8Dh5gY"
+  },
+  {
+   "name": "Leonel Castillo - Con hilo de seda",
+   "spotify": "6wi1a2XMxmtPC0CMPY1E14"
+  },
+  {
+   "name": "Jona - Smart Cats vs Dumb Dogs",
+   "spotify": "0sp8AUkNjPjqHPJFXL0lPt"
+  },
+  {
+   "name": "Martin Buttrich - Cloudy Bay",
+   "spotify": "6lmj5EnLIknkdBpDVPMcbk"
+  },
+  {
+   "name": "Extrawelt - Titelheld",
+   "spotify": "0iO2f6jCvtRh3BPLggZfVh"
+  },
+  {
+   "name": "Stephan Bodzin - Kerosene",
+   "spotify": "11zbhLPuImgZCC85Z6E6a9"
+  },
+  {
+   "name": "Soundstream - Makin' Love",
+   "spotify": "1pjGAaEbP8x5wJVBJe7ial"
+  },
+  {
+   "name": "Andre Kraml - Safari (James Holden remix)",
+   "spotify": "5qshyDRmJ0B454gKgWZzHQ"
+  },
+  {
+   "name": "Blunted Dummies - House For All",
+   "spotify": "09GUoBFkZmMNBQ2h4JFsZT"
+  },
+  {
+   "name": "Pär Grindvik - Do Us Part",
+   "spotify": "0v99QacNZy6eWXVThtseNf"
+  }
+ ],
+ "mostCharted": [
+  {
+   "name": "Larry Heard Presents Mr. White - The Sun Can't Compare (Long version)",
+   "spotify": "12FRZE0Xc6Eklfgaj2j5TA",
+   "timesCharted": 46
+  },
+  {
+   "name": "Ricardo Villalobos - 808 The Bassqueen",
+   "spotify": null,
+   "timesCharted": 32
+  },
+  {
+   "name": "Audion - Mouth to Mouth",
+   "spotify": "1r05GFO79kV8zkyExCfzbN",
+   "timesCharted": 31
+  },
+  {
+   "name": "Soundstream - Good Soul",
+   "spotify": "6coDKDUOAf8d3o58gBC6nh",
+   "timesCharted": 29
+  },
+  {
+   "name": "Soundstream - Makin' Love",
+   "spotify": "1pjGAaEbP8x5wJVBJe7ial",
+   "timesCharted": 27
+  },
+  {
+   "name": "Oxia - Domino",
+   "spotify": "2cVPZYAzumN7R0Zsh9mGA2",
+   "timesCharted": 26
+  },
+  {
+   "name": "Cobblestone Jazz - India In Me",
+   "spotify": "507CmY5bfQo8jhNzKyvn6C",
+   "timesCharted": 21
+  },
+  {
+   "name": "Blunted Dummies - House For All",
+   "spotify": "09GUoBFkZmMNBQ2h4JFsZT",
+   "timesCharted": 20
+  },
+  {
+   "name": "Martin Buttrich - Full Clip",
+   "spotify": "351ChPiDXOtkAqOswlUWdF",
+   "timesCharted": 20
+  },
+  {
+   "name": "Soundstream - Love Jam",
+   "spotify": "47MD7T2E1ZfFlJkIbbdCrF",
+   "timesCharted": 20
+  },
+  {
+   "name": "Headman - it rough (chicken lips remix)",
+   "spotify": "04EIXWm85XdTsztCyBoHQl",
+   "timesCharted": 19
+  },
+  {
+   "name": "Soundstream - Soul Train",
+   "spotify": "4l4GPucTmmwklWT61qpMLq",
+   "timesCharted": 19
+  },
+  {
+   "name": "Antena - Camino Del Sol (Joakim remix)",
+   "spotify": "1wC1W21E9ElEwVtA9xh8cH",
+   "timesCharted": 17
+  },
+  {
+   "name": "Minimal Man - Make A Move EP",
+   "spotify": null,
+   "timesCharted": 17
+  },
+  {
+   "name": "Pier Bucci - Hay Consuelo (Samim Remix)",
+   "spotify": "0qvj5JxQ1Jy1811dMDppJR",
+   "timesCharted": 17
+  },
+  {
+   "name": "REshuffle - Hedonism",
+   "spotify": "6831GwhYEdEJFFPLCjQGZf",
+   "timesCharted": 17
+  },
+  {
+   "name": "Radio Slave - My Bleep (Roman Flügel Remix)",
+   "spotify": "5F0ISjxQDHtmGmz7eBCmsI",
+   "timesCharted": 15
+  },
+  {
+   "name": "X-Press 2 feat. Rob Harvey - Kill 100 (Carl Craig Remix)",
+   "spotify": null,
+   "timesCharted": 15
+  },
+  {
+   "name": "Marc Houle - Bay Of Figs",
+   "spotify": "5phCvCfEF7UfkzqvIef5Br",
+   "timesCharted": 14
+  },
+  {
+   "name": "Rodamaal - Insomnia feat. Claudia Franco (Kemistry remix)",
+   "spotify": null,
+   "timesCharted": 14
+  }
+ ],
+ "labels": [
+  {
+   "name": "Ibadan Records",
+   "count": 19
+  },
+  {
+   "name": "Rekids",
+   "count": 9
+  },
+  {
+   "name": "Mobilee",
+   "count": 8
+  },
+  {
+   "name": "Sound Stream",
+   "count": 8
+  },
+  {
+   "name": "Real Soon",
+   "count": 7
+  },
+  {
+   "name": "Rrygular",
+   "count": 7
+  },
+  {
+   "name": "Cocoon Recordings",
+   "count": 6
+  },
+  {
+   "name": "M-nus",
+   "count": 6
+  },
+  {
+   "name": "Mo's Ferry Prod.",
+   "count": 6
+  },
+  {
+   "name": "Definitive Recordings",
+   "count": 5
+  }
+ ],
+ "djs": [
+  {
+   "name": "Ralf Kollmann",
+   "count": 8
+  },
+  {
+   "name": "Sebo K",
+   "count": 7
+  },
+  {
+   "name": "Christian Smith",
+   "count": 6
+  },
+  {
+   "name": "Dominik Eulberg",
+   "count": 6
+  },
+  {
+   "name": "Ellen Allien",
+   "count": 6
+  },
+  {
+   "name": "Heidi",
+   "count": 5
+  },
+  {
+   "name": "Ryan Elliott",
+   "count": 5
+  },
+  {
+   "name": "System Of Survival",
+   "count": 5
+  },
+  {
+   "name": "Chamelio Salamander",
+   "count": 4
+  },
+  {
+   "name": "Guy Gerber",
+   "count": 4
+  }
+ ],
+ "updated": "2026-12-05"
+}

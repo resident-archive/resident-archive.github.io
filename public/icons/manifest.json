@@ -1,0 +1,10 @@
+{
+  "name": "RA: Resident Archive",
+  "short_name": "Resident Archive",
+  "icons": [
+    { "src": "/icons/android-icon-192x192.png", "sizes": "192x192", "type": "image/png" }
+  ],
+  "theme_color": "#2B2D30",
+  "background_color": "#2B2D30",
+  "display": "browser"
+}

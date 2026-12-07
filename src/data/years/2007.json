@@ -1,0 +1,367 @@
+{
+ "year": 2007,
+ "total": 7220,
+ "onSpotify": 2750,
+ "folded": 0,
+ "playlists": [
+  {
+   "name": "RA: 2007",
+   "id": "23PFF4m6a0AWtfxnY1E2Je"
+  }
+ ],
+ "topArtists": [
+  {
+   "name": "Marc Romboy",
+   "count": 20
+  },
+  {
+   "name": "Gui Boratto",
+   "count": 18
+  },
+  {
+   "name": "Chaim",
+   "count": 16
+  },
+  {
+   "name": "Guy J",
+   "count": 16
+  },
+  {
+   "name": "David K",
+   "count": 15
+  },
+  {
+   "name": "Pan-Pot",
+   "count": 14
+  },
+  {
+   "name": "Robert Babicz",
+   "count": 14
+  },
+  {
+   "name": "Stephan Bodzin",
+   "count": 14
+  },
+  {
+   "name": "Dubfire",
+   "count": 13
+  },
+  {
+   "name": "Gabriel Ananda",
+   "count": 13
+  },
+  {
+   "name": "Martinez",
+   "count": 13
+  },
+  {
+   "name": "Paul Ritch",
+   "count": 13
+  },
+  {
+   "name": "Solomun",
+   "count": 13
+  },
+  {
+   "name": "Underworld",
+   "count": 13
+  },
+  {
+   "name": "UNKLE",
+   "count": 12
+  },
+  {
+   "name": "Deadmau5",
+   "count": 11
+  },
+  {
+   "name": "Einzelkind",
+   "count": 11
+  },
+  {
+   "name": "Guillaume & The Coutu Dumonts",
+   "count": 11
+  },
+  {
+   "name": "John Dahlbäck",
+   "count": 11
+  },
+  {
+   "name": "Joris Voorn",
+   "count": 11
+  }
+ ],
+ "breakthroughs": [
+  {
+   "name": "Gui Boratto",
+   "count": 18
+  },
+  {
+   "name": "Guy J",
+   "count": 16
+  },
+  {
+   "name": "Dubfire",
+   "count": 13
+  },
+  {
+   "name": "Paul Ritch",
+   "count": 13
+  },
+  {
+   "name": "Solomun",
+   "count": 13
+  },
+  {
+   "name": "Underworld",
+   "count": 13
+  },
+  {
+   "name": "UNKLE",
+   "count": 12
+  },
+  {
+   "name": "Guillaume & The Coutu Dumonts",
+   "count": 11
+  },
+  {
+   "name": "Tiger Stripes",
+   "count": 11
+  },
+  {
+   "name": "DJ Gregory",
+   "count": 10
+  }
+ ],
+ "remixShare": 29.4,
+ "remixShareBefore": 23.6,
+ "picks": [
+  {
+   "name": "Sascha Funke - Forms & Shapes",
+   "spotify": "2bz5w7fOIgKub3fsAqIZm8"
+  },
+  {
+   "name": "Marlon D - Jesus Creates Sound (Main Mix)",
+   "spotify": "2ULSFDDqaXyXRY49XHf5e1"
+  },
+  {
+   "name": "Spirit Catcher - Sweet Deal",
+   "spotify": "3a6E8BoMiT8u8PKMjJjcct"
+  },
+  {
+   "name": "Massi DL - WONDERLAND",
+   "spotify": "1dlJMTObilSWsNGJNrLqTz"
+  },
+  {
+   "name": "Daso - Meine",
+   "spotify": "2KUcdsb8TLCtj4RtULT4Sw"
+  },
+  {
+   "name": "Mike Dunn - So Let It Be House",
+   "spotify": "5MrYlQKELEKntLuYAuJIbl"
+  },
+  {
+   "name": "Jaxson - Smokemachine (Williams remix)",
+   "spotify": "7lRJcuN5fimKVXxtxsqROX"
+  },
+  {
+   "name": "Kiki & Sasse - Belvedere",
+   "spotify": "5YD6dXeEHKIkbzabts64Ol"
+  },
+  {
+   "name": "Jaxson - smokemachine",
+   "spotify": "3ACjFqLcJYm5Tfr34G4Lon"
+  },
+  {
+   "name": "Amp Fiddler - Ridin' (Carl Craig Edit)",
+   "spotify": "3Q6BqSwUNkE10BC59GtNFU"
+  }
+ ],
+ "mostCharted": [
+  {
+   "name": "Mood II Swing - Move Me",
+   "spotify": "4USxDK8DgwYH2JxnOSBYyG",
+   "timesCharted": 62
+  },
+  {
+   "name": "Mlle Caro & Franck Garcia - Dead Souls (Radio Slave Long Distance Kiss Mix)",
+   "spotify": "6TeqEGbfU2QlSpDfJRTuKc",
+   "timesCharted": 56
+  },
+  {
+   "name": "Kenlou - The Bounce",
+   "spotify": "30y6AIWDz0xop8Vtfn2EyM",
+   "timesCharted": 54
+  },
+  {
+   "name": "Guido Schneider & André Galuzzi - Albertino",
+   "spotify": null,
+   "timesCharted": 53
+  },
+  {
+   "name": "Sebo K - Far Out",
+   "spotify": "40URnboNacEumKfdalZKO7",
+   "timesCharted": 51
+  },
+  {
+   "name": "Dubfire - Ribcage",
+   "spotify": "4oUIgPmD6ey125h4q8V1a4",
+   "timesCharted": 50
+  },
+  {
+   "name": "Losoul - Open Door",
+   "spotify": "2ihgY3lpJMngAlmBCF3tJT",
+   "timesCharted": 50
+  },
+  {
+   "name": "Metro Area - Miura",
+   "spotify": "7wu4CDoKfHqbaJCNO2qvza",
+   "timesCharted": 50
+  },
+  {
+   "name": "NUfrequency feat. Shara Nelson - Go That Deep (Charles Webster remix)",
+   "spotify": null,
+   "timesCharted": 49
+  },
+  {
+   "name": "DJ Emerson & Dubnitzky - Gentle One (Nick Curly remix)",
+   "spotify": null,
+   "timesCharted": 47
+  },
+  {
+   "name": "Unknown Artist - Unknown",
+   "spotify": "0eGic5gVSZJdJla2Mmzbi5",
+   "timesCharted": 47
+  },
+  {
+   "name": "Radio Slave - Bell Clap Dance",
+   "spotify": "6aidXS2oVgg21f9V4b48tM",
+   "timesCharted": 45
+  },
+  {
+   "name": "Pär Grindvik - Do Us Part (Len Faki remix)",
+   "spotify": "1rZhRXZOyV2eUhuDH1iHYE",
+   "timesCharted": 43
+  },
+  {
+   "name": "System 7 - Space Bird (Dubfire Deep Space remix)",
+   "spotify": "4X1cNrr4LXeVRac1e7kqBq",
+   "timesCharted": 41
+  },
+  {
+   "name": "Djuma Soundsystem - Bipolar",
+   "spotify": "4e2pAFECNvDpdsi5RjVdJT",
+   "timesCharted": 40
+  },
+  {
+   "name": "Ricardo Villalobos - Enfants (Chants)",
+   "spotify": null,
+   "timesCharted": 38
+  },
+  {
+   "name": "Ron Trent - Altered States",
+   "spotify": "3vVJ7Ge0Cg96V8rvWtnSKW",
+   "timesCharted": 38
+  },
+  {
+   "name": "Pan-Pot feat. Hugh Betcha - Charly (Anja Schneider Tex Mex Mix)",
+   "spotify": null,
+   "timesCharted": 37
+  },
+  {
+   "name": "SIS - Orgsa",
+   "spotify": null,
+   "timesCharted": 37
+  },
+  {
+   "name": "Johnny D - Walkman",
+   "spotify": "7xrCfT8KdpaQ1a0Ohqwyzk",
+   "timesCharted": 36
+  }
+ ],
+ "labels": [
+  {
+   "name": "M-nus",
+   "count": 53
+  },
+  {
+   "name": "Get Physical Music",
+   "count": 46
+  },
+  {
+   "name": "Kompakt",
+   "count": 42
+  },
+  {
+   "name": "Cocoon Recordings",
+   "count": 40
+  },
+  {
+   "name": "Urbantorque",
+   "count": 39
+  },
+  {
+   "name": "Poker Flat Recordings",
+   "count": 35
+  },
+  {
+   "name": "BPitch Control",
+   "count": 33
+  },
+  {
+   "name": "Mobilee",
+   "count": 31
+  },
+  {
+   "name": "Systematic Recordings",
+   "count": 29
+  },
+  {
+   "name": "Cadenza Records",
+   "count": 26
+  }
+ ],
+ "djs": [
+  {
+   "name": "Dirt Crew",
+   "count": 52
+  },
+  {
+   "name": "Bas",
+   "count": 51
+  },
+  {
+   "name": "Chaim",
+   "count": 50
+  },
+  {
+   "name": "Cedric Maison",
+   "count": 49
+  },
+  {
+   "name": "Lawrence",
+   "count": 49
+  },
+  {
+   "name": "Leyk",
+   "count": 49
+  },
+  {
+   "name": "Sebo K",
+   "count": 48
+  },
+  {
+   "name": "Mr Henry Von",
+   "count": 46
+  },
+  {
+   "name": "Dualton",
+   "count": 45
+  },
+  {
+   "name": "X-Press 2",
+   "count": 45
+  }
+ ],
+ "updated": "2026-12-05"
+}

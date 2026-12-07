@@ -1,0 +1,192 @@
+{
+ "year": 2016,
+ "total": 61035,
+ "onSpotify": 29589,
+ "folded": 0,
+ "playlists": [
+  {
+   "name": "RA: 2016",
+   "id": "30gAWePgNO0u6ZBaEHtNJu"
+  },
+  {
+   "name": "RA: 2016 (2)",
+   "id": "5KbCIE5tU07UVAP0qVHNF3"
+  },
+  {
+   "name": "RA: 2016 (3)",
+   "id": "2me6fTjEjLNIEyv2nBKoNO"
+  }
+ ],
+ "topArtists": [
+  {
+   "name": "Dennis Cruz",
+   "count": 59
+  },
+  {
+   "name": "Exos",
+   "count": 52
+  },
+  {
+   "name": "Slam",
+   "count": 51
+  },
+  {
+   "name": "Mr. G",
+   "count": 47
+  },
+  {
+   "name": "moi",
+   "count": 40
+  },
+  {
+   "name": "Third Son",
+   "count": 40
+  },
+  {
+   "name": "Corvum",
+   "count": 39
+  },
+  {
+   "name": "Angelo Ferreri",
+   "count": 38
+  },
+  {
+   "name": "Developer",
+   "count": 38
+  },
+  {
+   "name": "Riva Starr",
+   "count": 38
+  },
+  {
+   "name": "Claudio Gasparini",
+   "count": 37
+  },
+  {
+   "name": "Noir",
+   "count": 37
+  },
+  {
+   "name": "AFFKT",
+   "count": 35
+  },
+  {
+   "name": "Pig&Dan",
+   "count": 35
+  },
+  {
+   "name": "Oscar Mulero",
+   "count": 34
+  },
+  {
+   "name": "Varhat",
+   "count": 34
+  },
+  {
+   "name": "Abstract Division",
+   "count": 33
+  },
+  {
+   "name": "Eduardo de la Calle",
+   "count": 33
+  },
+  {
+   "name": "Green Velvet",
+   "count": 32
+  },
+  {
+   "name": "ToolTech",
+   "count": 32
+  }
+ ],
+ "breakthroughs": [
+  {
+   "name": "mic&rob",
+   "count": 28
+  },
+  {
+   "name": "Solardo",
+   "count": 27
+  },
+  {
+   "name": "YYY",
+   "count": 24
+  },
+  {
+   "name": "Gear Box",
+   "count": 20
+  },
+  {
+   "name": "Chris Maico Schmidt",
+   "count": 18
+  },
+  {
+   "name": "Swoy",
+   "count": 15
+  },
+  {
+   "name": "Moises",
+   "count": 14
+  },
+  {
+   "name": "UBX127",
+   "count": 14
+  },
+  {
+   "name": "Alessandro Adriani",
+   "count": 13
+  },
+  {
+   "name": "Anna V.",
+   "count": 13
+  }
+ ],
+ "remixShare": 16.5,
+ "remixShareBefore": 17.8,
+ "picks": [
+  {
+   "name": "Malandra jr. - Dance Warriors",
+   "spotify": "4FwFwH0ii7DA6M0spadNYj"
+  },
+  {
+   "name": "Retsof - Culling The Drones",
+   "spotify": "0lLIGUuoeZXHbBx5QtcgCz"
+  },
+  {
+   "name": "Harry Romero - What What",
+   "spotify": "36An13YS7IEkDGjsxFE8fo"
+  },
+  {
+   "name": "Nite Jewel - I Mean It",
+   "spotify": "6e1KIerMmZAP6rOq04zexL"
+  },
+  {
+   "name": "Deam - The Noise",
+   "spotify": "6PwiCAawuQ4q0gGq8nuYtK"
+  },
+  {
+   "name": "ANNA - Redemption",
+   "spotify": "4Qkn99VAAI7nrVYTYdCs0x"
+  },
+  {
+   "name": "Jared D - Hallow",
+   "spotify": "2itqtq2Y4UbWvTOV9g3Jxf"
+  },
+  {
+   "name": "Peter O - New Order",
+   "spotify": "4QHiK871rmk55XVbtPisw1"
+  },
+  {
+   "name": "Sebastian Voigt - Rua Ferreira",
+   "spotify": "3GIJ2XKnCDpakryXBRYteO"
+  },
+  {
+   "name": "Etbonz - My Kinda Future (Prins Thomas Diskomiks)",
+   "spotify": "04fi1cw8R4TJnXrb56Fofy"
+  }
+ ],
+ "mostCharted": [],
+ "labels": [],
+ "djs": [],
+ "updated": "2026-12-05"
+}

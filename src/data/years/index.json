@@ -1,0 +1,92 @@
+[
+ {
+  "year": 2006,
+  "total": 1253,
+  "onSpotify": 559,
+  "remixShare": 23.6
+ },
+ {
+  "year": 2007,
+  "total": 7220,
+  "onSpotify": 2750,
+  "remixShare": 29.4
+ },
+ {
+  "year": 2008,
+  "total": 26084,
+  "onSpotify": 9436,
+  "remixShare": 29.7
+ },
+ {
+  "year": 2009,
+  "total": 57942,
+  "onSpotify": 23752,
+  "remixShare": 30.1
+ },
+ {
+  "year": 2010,
+  "total": 87891,
+  "onSpotify": 40943,
+  "remixShare": 28.0
+ },
+ {
+  "year": 2011,
+  "total": 110377,
+  "onSpotify": 53110,
+  "remixShare": 26.8
+ },
+ {
+  "year": 2012,
+  "total": 107842,
+  "onSpotify": 45663,
+  "remixShare": 25.1
+ },
+ {
+  "year": 2013,
+  "total": 90014,
+  "onSpotify": 36596,
+  "remixShare": 22.1
+ },
+ {
+  "year": 2014,
+  "total": 72726,
+  "onSpotify": 30826,
+  "remixShare": 20.2
+ },
+ {
+  "year": 2015,
+  "total": 64004,
+  "onSpotify": 28766,
+  "remixShare": 17.8
+ },
+ {
+  "year": 2016,
+  "total": 61035,
+  "onSpotify": 29589,
+  "remixShare": 16.5
+ },
+ {
+  "year": 2017,
+  "total": 55797,
+  "onSpotify": 35134,
+  "remixShare": 15.4
+ },
+ {
+  "year": 2018,
+  "total": 48810,
+  "onSpotify": 29300,
+  "remixShare": 14.7
+ },
+ {
+  "year": 2019,
+  "total": 40681,
+  "onSpotify": 23005,
+  "remixShare": 14.1
+ },
+ {
+  "year": 2020,
+  "total": 30028,
+  "onSpotify": 17332,
+  "remixShare": 13.1
+ }
+]

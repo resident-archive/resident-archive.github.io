@@ -1,0 +1,205 @@
+@import '@fontsource-variable/source-code-pro';
+
+/* The incumbent world: charcoal ground, black ink, white text, and two accents
+   that only ever appear as highlights on black: RA yellow and Spotify green. */
+:root {
+  --ground: #2b2d30;
+  --ink: #000;
+  --text: #fff;
+  --muted: #a3a5ac;
+  --line: rgb(255 255 255 / 0.1);
+  --ra: #ff0;
+  --spotify: #1db954;
+  --gutter: clamp(20px, 5vw, 64px);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: dark;
+  font-family: 'Source Code Pro Variable', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--ground);
+  color: var(--text);
+  scrollbar-color: #5c5e64 var(--ground);
+  -webkit-text-size-adjust: 100%;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+img, svg, iframe { display: block; max-width: 100%; }
+::selection { background: var(--text); color: var(--ground); }
+
+a { color: var(--text); text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: rgb(255 255 255 / 0.45); }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+h1:focus { outline: none; }
+
+h1, h2 { text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 1.1rem + 2.8vw, 3rem); line-height: 1.1; letter-spacing: -0.03em; font-weight: 700; margin: 0 0 1.25rem; }
+h2 { font-size: 1.125rem; line-height: 1.3; font-weight: 650; letter-spacing: -0.01em; margin: 3.5rem 0 0.75rem; }
+p { margin: 0 0 1.25em; max-width: 68ch; text-wrap: pretty; }
+code { font: inherit; }
+.note { color: var(--muted); font-size: 0.875rem; margin: -0.25rem 0 1rem; }
+
+/* The signature: a black bar behind a colored word */
+.hl { background: var(--ink); padding: 0.05em 0.3em; -webkit-box-decoration-break: clone; box-decoration-break: clone; overflow-wrap: anywhere; }
+.hl--ra { color: var(--ra); }
+.hl--spotify { color: var(--spotify); }
+a.hl { text-decoration: none; transition: background-color 150ms, color 150ms; }
+a.hl--ra:hover { background: var(--ra); color: var(--ink); }
+a.hl--spotify:hover { background: var(--spotify); color: var(--ink); }
+
+.skip { position: absolute; left: 8px; top: -100px; z-index: 3; background: var(--text); color: var(--ink); padding: 8px 12px; }
+.skip:focus { top: 8px; }
+
+/* Shell */
+.site { display: flex; flex-direction: column; min-height: 100dvh; }
+.page { flex: 1; width: min(100% - 2 * var(--gutter), 1120px); margin-inline: auto; padding-block: clamp(48px, 8vw, 96px) 72px; }
+.loading { color: var(--muted); }
+
+/* Years banner across the top; the GitHub corner covers its right end */
+.years-banner {
+  display: flex; align-items: center; gap: 4px;
+  padding: 8px 88px; background: var(--ink); font-size: 0.875rem;
+  white-space: nowrap; overflow-x: auto; scrollbar-width: none;
+}
+.years-banner::-webkit-scrollbar { display: none; }
+.years-banner__label { color: var(--muted); margin: 0 10px 0 auto; }
+.years-banner a:last-child { margin-right: auto; } /* centred, yet scrolls from the start when too wide */
+.years-banner a { color: var(--text); padding: 2px 6px; text-decoration: none; transition: background-color 150ms, color 150ms; }
+.years-banner a:hover, .years-banner a[aria-current] { background: var(--text); color: var(--ink); }
+
+.github-corner { position: absolute; top: 0; right: 0; z-index: 2; }
+.github-corner svg { fill: #151513; color: var(--text); }
+.github-corner:hover .octo-arm { animation: octocat-wave 560ms ease-in-out; }
+.octo-arm { transform-origin: 130px 106px; }
+@keyframes octocat-wave { 0%, 100% { transform: rotate(0); } 20%, 60% { transform: rotate(-25deg); } 40%, 80% { transform: rotate(10deg); } }
+
+/* Homepage */
+.home { display: grid; gap: 48px; align-items: start; }
+@media (min-width: 960px) { .home { grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.8fr); gap: 72px; } }
+.home h1 a { text-decoration: none; }
+.tagline { font-weight: 600; font-size: 1.0625rem; padding-bottom: 1rem; border-bottom: 1px solid rgb(255 255 255 / 0.25); margin-bottom: 2rem; }
+.home__intro p:not(.tagline) { font-size: 1.0625rem; line-height: 1.85; }
+.icon-chart { display: inline-block; width: 0.95em; height: 0.95em; vertical-align: -0.1em; }
+
+.last-song { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.5rem; }
+.last-song iframe { width: 100%; max-width: 360px; height: 352px; border: 0; border-radius: 12px; background: var(--ink); margin-bottom: 0.5rem; }
+.last-song__meta { color: #dedfe5; font-size: 0.8125rem; margin: 0; }
+.last-song .track { align-items: center; margin: 0; }
+
+.track { display: flex; flex-direction: column; align-items: flex-start; gap: 0.3rem; min-width: 0; }
+.track__title { overflow-wrap: anywhere; }
+.track__artists { color: var(--muted); font-size: 0.875rem; overflow-wrap: anywhere; }
+
+.years-list { margin-top: clamp(72px, 11vw, 128px); }
+.years-list ol { list-style: none; margin: 0; padding: 0; max-width: 880px; }
+.years-list__row {
+  display: grid; grid-template-columns: 4ch minmax(0, 1fr) 7ch 4ch; gap: 1rem; align-items: center;
+  padding: 0.3rem 0.5rem; margin-inline: -0.5rem; text-decoration: none; font-variant-numeric: tabular-nums;
+}
+.years-list__row:hover { background: rgb(0 0 0 / 0.35); }
+.years-list__year { font-weight: 650; }
+.years-list__bar { display: block; height: 0.75rem; }
+.years-list__bar > span { display: block; position: relative; height: 100%; width: calc(var(--total) * 100%); min-width: 2px; background: var(--ink); transform-origin: left; }
+.years-list__bar > span::after { content: ''; position: absolute; inset: 0 auto 0 0; width: calc(var(--found) * 100%); background: var(--spotify); }
+.years-list__count { text-align: right; }
+.years-list__share { color: var(--muted); text-align: right; }
+.key { display: inline-block; width: 0.8em; height: 0.8em; vertical-align: -0.05em; }
+.key--spotify { background: var(--spotify); }
+
+/* Year pages */
+.crumbs { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--muted); font-size: 0.875rem; }
+.pager { display: flex; gap: 1rem; }
+.year__head { margin-top: 2rem; }
+.year__lede { font-size: 1.0625rem; line-height: 1.85; }
+
+.playlists { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
+.playlist { display: inline-block; padding: 0.45rem 0.8rem; background: var(--ink); color: var(--spotify); font-weight: 600; text-decoration: none; transition: background-color 150ms, color 150ms; }
+.playlist:hover { background: var(--spotify); color: var(--ink); }
+
+.columns { display: grid; gap: 0 4rem; }
+@media (min-width: 820px) { .columns { grid-template-columns: 1fr 1fr; } }
+
+.rank { list-style: none; margin: 0; padding: 0; }
+.rank li {
+  position: relative; isolation: isolate;
+  display: grid; grid-template-columns: 2.5ch minmax(0, 1fr) auto; gap: 0.75rem; align-items: baseline;
+  padding: 0.28rem 0.5rem; font-variant-numeric: tabular-nums;
+}
+.rank li + li { margin-top: 2px; }
+.rank li::before { content: ''; position: absolute; inset: 0 auto 0 0; z-index: -1; width: calc(var(--share) * 100%); background: var(--ink); transform-origin: left; }
+.rank__pos { color: var(--muted); font-size: 0.8125rem; text-align: right; }
+.rank__name { overflow-wrap: anywhere; }
+.rank__count { color: var(--muted); }
+.rank .track { gap: 0.15rem; }
+
+.big-number { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
+
+.remix-chart { margin: 1.5rem 0 0; max-width: 880px; }
+.remix-chart ol { display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 4px; list-style: none; margin: 0; padding: 0; }
+.remix-chart a { display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; height: 172px; gap: 6px; color: var(--muted); text-decoration: none; text-align: center; font-size: 0.6875rem; font-variant-numeric: tabular-nums; }
+.remix-chart__bar { display: block; height: calc(var(--h) * 128px); min-height: 2px; background: var(--ink); transform-origin: bottom; transition: background-color 150ms; }
+.remix-chart a:hover .remix-chart__bar { background: #6b6d73; }
+.remix-chart a[aria-current] { color: var(--text); font-weight: 650; }
+.remix-chart a[aria-current] .remix-chart__bar { background: var(--text); }
+.remix-chart figcaption { color: var(--muted); font-size: 0.8125rem; margin-top: 0.75rem; }
+
+.tracks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 3rem; }
+@media (min-width: 820px) { .tracks { grid-template-columns: 1fr 1fr; } }
+.tracks li { padding: 0.7rem 0; border-top: 1px solid var(--line); }
+
+.year-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 5rem; }
+.year-nav__link { display: flex; flex-direction: column; gap: 0.15rem; padding: 1.1rem 1.4rem; background: var(--ink); text-decoration: none; transition: background-color 150ms, color 150ms; }
+.year-nav__link--next { text-align: right; align-items: flex-end; }
+.year-nav__link:hover { background: var(--text); color: var(--ink); }
+.year-nav__dir, .year-nav__meta { font-size: 0.8125rem; color: var(--muted); }
+.year-nav__link:hover .year-nav__dir, .year-nav__link:hover .year-nav__meta { color: #44464c; }
+.year-nav__year { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+
+.not-found { padding-block: 4rem; }
+
+/* The one authored moment: data bars draw in, from the left (lists) or the floor (chart) */
+@media (prefers-reduced-motion: no-preference) {
+  .rank li::before { animation: draw-x 900ms var(--ease-out) both; animation-delay: calc(var(--i) * 22ms); }
+  .years-list__bar > span { animation: draw-x 900ms var(--ease-out) both; }
+  .remix-chart__bar { animation: draw-y 900ms var(--ease-out) both; }
+  @keyframes draw-x { from { transform: scaleX(0); } }
+  @keyframes draw-y { from { transform: scaleY(0); } }
+}
+
+/* Footer: split buttons the height of the Buy Me a Coffee button */
+.footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; width: min(100% - 2 * var(--gutter), 1120px); margin: 0 auto; padding: 16px 0 24px; }
+.chip-coffee { height: 30px; width: auto; }
+.chip { display: inline-flex; height: 30px; border-radius: 4px; overflow: hidden; font-size: 0.8125rem; line-height: 30px; white-space: nowrap; }
+.chip a { padding: 0 10px; color: inherit; text-decoration: none; display: inline-flex; align-items: center; }
+.chip a:hover { background: rgb(127 127 127 / 0.3); }
+.chip__label { font-weight: 700; }
+.chip svg { width: 15px; height: 15px; margin-right: 6px; }
+.chip__count { border-left: 1px solid rgb(127 127 127 / 0.45); background: rgb(127 127 127 / 0.18); font-variant-numeric: tabular-nums; }
+.chip--x { background: var(--ink); color: var(--text); }
+.chip--spotify { background: var(--spotify); color: var(--ink); }
+.chip--github { background: #f6f8fa; color: #24292f; }
+
+@media (max-width: 640px) {
+  :root { font-size: 15px; }
+  .years-banner { padding: 8px 88px 8px 20px; font-size: 0.75rem; }
+  .github-corner svg { width: 64px; height: 64px; }
+  .github-corner .octo-arm { animation: octocat-wave 560ms ease-in-out; }
+  .github-corner:hover .octo-arm { animation: none; }
+  /* Spotify's compact player: its tall one crops below 300px wide */
+  .last-song iframe { height: 152px; max-width: none; }
+  .years-list__row { grid-template-columns: 4ch minmax(0, 1fr) 7ch; gap: 0.75rem; }
+  .years-list__share { display: none; }
+  .remix-chart ol { gap: 2px; }
+  .remix-chart a { height: 140px; font-size: 0.75rem; }
+  .remix-chart__bar { height: calc(var(--h) * 100px); }
+  .remix-chart__value { visibility: hidden; }
+  .remix-chart a[aria-current] .remix-chart__value { visibility: visible; }
+  .remix-chart__century { display: none; }
+  .year-nav__link { padding: 0.9rem 1rem; }
+  .year-nav__year { font-size: 1.375rem; }
+  .chip-coffee, .chip { height: 24px; }
+  .chip { line-height: 24px; font-size: 0.75rem; border-radius: 3px; }
+  .chip a { padding: 0 7px; }
+  .chip svg { width: 11px; height: 11px; margin-right: 4px; }
+}

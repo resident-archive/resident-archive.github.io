@@ -1,0 +1,367 @@
+{
+ "year": 2008,
+ "total": 26084,
+ "onSpotify": 9436,
+ "folded": 0,
+ "playlists": [
+  {
+   "name": "RA: 2008",
+   "id": "6JN4mbww3BvFd6V67Wb4AE"
+  }
+ ],
+ "topArtists": [
+  {
+   "name": "Lutzenkirchen",
+   "count": 38
+  },
+  {
+   "name": "Minilogue",
+   "count": 36
+  },
+  {
+   "name": "Brothers' Vibe",
+   "count": 34
+  },
+  {
+   "name": "Mark Broom",
+   "count": 34
+  },
+  {
+   "name": "dOP",
+   "count": 32
+  },
+  {
+   "name": "Kerri Chandler",
+   "count": 30
+  },
+  {
+   "name": "Cesare",
+   "count": 29
+  },
+  {
+   "name": "Kolombo",
+   "count": 29
+  },
+  {
+   "name": "Disorder",
+   "count": 28
+  },
+  {
+   "name": "Seuil",
+   "count": 27
+  },
+  {
+   "name": "Butch",
+   "count": 26
+  },
+  {
+   "name": "Fergie",
+   "count": 26
+  },
+  {
+   "name": "Robert Babicz",
+   "count": 25
+  },
+  {
+   "name": "Lemos",
+   "count": 24
+  },
+  {
+   "name": "Moonbeam",
+   "count": 24
+  },
+  {
+   "name": "Spektre",
+   "count": 24
+  },
+  {
+   "name": "Anthony Collins",
+   "count": 23
+  },
+  {
+   "name": "Robert Owens",
+   "count": 23
+  },
+  {
+   "name": "Terry Lee Brown Junior",
+   "count": 23
+  },
+  {
+   "name": "Extrawelt",
+   "count": 22
+  }
+ ],
+ "breakthroughs": [
+  {
+   "name": "Cesare",
+   "count": 29
+  },
+  {
+   "name": "Disorder",
+   "count": 28
+  },
+  {
+   "name": "Terry Lee Brown Junior",
+   "count": 23
+  },
+  {
+   "name": "Robert Dietz",
+   "count": 20
+  },
+  {
+   "name": "Kreon",
+   "count": 19
+  },
+  {
+   "name": "Rennie Foster",
+   "count": 19
+  },
+  {
+   "name": "Simone Tavazzi",
+   "count": 19
+  },
+  {
+   "name": "Basti Grub",
+   "count": 18
+  },
+  {
+   "name": "Paulo Olarte",
+   "count": 18
+  },
+  {
+   "name": "Ray Okpara",
+   "count": 18
+  }
+ ],
+ "remixShare": 29.7,
+ "remixShareBefore": 29.4,
+ "picks": [
+  {
+   "name": "Oliver Koletzki - This is so fucking oldschool",
+   "spotify": "67jmnoYOknQ4B2UaMv2mO8"
+  },
+  {
+   "name": "Pizeta - Klezmer feat. Reagadelica",
+   "spotify": "2eejcHNN1VOwSJfbhVkCIC"
+  },
+  {
+   "name": "Tiefschwarz - Liquid Cherries",
+   "spotify": "7sb7yGRVZxtQcAInUw13Fw"
+  },
+  {
+   "name": "Matt Star - Morgenstimmung",
+   "spotify": "3emivfkV5YzS2RwO9LP1fV"
+  },
+  {
+   "name": "Metrica - One Night",
+   "spotify": "3YYgIhmCXL8T7QufT6SDwo"
+  },
+  {
+   "name": "Tony Foster - It Is All Around Us",
+   "spotify": "6JOVZkuvDfxTNPgnBuCaUT"
+  },
+  {
+   "name": "Matthias Meyer - Tout Va Bien",
+   "spotify": "2n9wTTNkfGXNJRMKGyGA0d"
+  },
+  {
+   "name": "Timo Maas - Subtellite",
+   "spotify": "4zCIw0L2LymZ4iHSU0T9Et"
+  },
+  {
+   "name": "Pindrop - Madhouse",
+   "spotify": "68Q6jFwEYikOrTslqEBP6I"
+  },
+  {
+   "name": "TJ Kong & Nuno dos Santos - Tranentrekker",
+   "spotify": "1piD9H9GYGHWIxppXGExYu"
+  }
+ ],
+ "mostCharted": [
+  {
+   "name": "2020 Soundsystem - Sliding Away (Johnny D Vocal remix)",
+   "spotify": null,
+   "timesCharted": 192
+  },
+  {
+   "name": "Axel Boman - Purple Drank",
+   "spotify": "6Et0HVNJuGUcgL4tlt3ktp",
+   "timesCharted": 192
+  },
+  {
+   "name": "Michel Cleis - La Mezcla",
+   "spotify": "5yHZSdKURZdQWKSAhwjioD",
+   "timesCharted": 154
+  },
+  {
+   "name": "Matt Star - Kühle Fliege (Hugo remix)",
+   "spotify": null,
+   "timesCharted": 148
+  },
+  {
+   "name": "Marco Carola - Bloody Cash",
+   "spotify": "6EjguJpBleBzVwSphza8T1",
+   "timesCharted": 139
+  },
+  {
+   "name": "Sebo K - Diva",
+   "spotify": "0Nbp9izqVgIqCPjDB93vEl",
+   "timesCharted": 130
+  },
+  {
+   "name": "DJ Koze - I Want To Sleep",
+   "spotify": "7bhuvIvtvqmLWf031uyUi5",
+   "timesCharted": 111
+  },
+  {
+   "name": "Martinez - Le Cirkus",
+   "spotify": "7KlgVXGjZcvpRbaLGspvl9",
+   "timesCharted": 111
+  },
+  {
+   "name": "Radio Slave - Grindhouse Tool (Dubfire Terror Planet mix)",
+   "spotify": null,
+   "timesCharted": 110
+  },
+  {
+   "name": "Guy Gerber - Timing",
+   "spotify": "0afRkHNvAisY2euxaI4Q9v",
+   "timesCharted": 109
+  },
+  {
+   "name": "Kerri Chandler - Pong (Ben Klock's Bones & Strings Rework)",
+   "spotify": null,
+   "timesCharted": 109
+  },
+  {
+   "name": "Ben Klock - Subzero",
+   "spotify": "7p6oXzBSPAXXz8Xb8gBPki",
+   "timesCharted": 106
+  },
+  {
+   "name": "Soundstream - 'Live' Goes On",
+   "spotify": "3K7NWffxh7BazRA5TrsaFa",
+   "timesCharted": 100
+  },
+  {
+   "name": "Argy & The Martinez Brothers - Debbie Downer",
+   "spotify": null,
+   "timesCharted": 98
+  },
+  {
+   "name": "Audiofly X - 1999",
+   "spotify": null,
+   "timesCharted": 98
+  },
+  {
+   "name": "SIS - Nesrib",
+   "spotify": "2HrzWyCKpx6jLEyu7r0QXY",
+   "timesCharted": 95
+  },
+  {
+   "name": "Lemon Popsicle - Awake (Don Melon's Peanut in LA Mix)",
+   "spotify": null,
+   "timesCharted": 93
+  },
+  {
+   "name": "Spencer Parker - Untitled Head",
+   "spotify": "7cFjifipMYOBnJINh5u6Pl",
+   "timesCharted": 90
+  },
+  {
+   "name": "Jamie Jones feat. Ost & Kjex - Summertime",
+   "spotify": null,
+   "timesCharted": 89
+  },
+  {
+   "name": "Nick Curly - Say Something",
+   "spotify": "3O7IsFJGwBoHMTct9UyOAJ",
+   "timesCharted": 89
+  }
+ ],
+ "labels": [
+  {
+   "name": "Great Stuff Recordings",
+   "count": 96
+  },
+  {
+   "name": "Soma Records",
+   "count": 92
+  },
+  {
+   "name": "Plastic City",
+   "count": 90
+  },
+  {
+   "name": "Get Physical Music",
+   "count": 83
+  },
+  {
+   "name": "M-nus",
+   "count": 78
+  },
+  {
+   "name": "Cocoon Recordings",
+   "count": 67
+  },
+  {
+   "name": "Nice & Nasty",
+   "count": 64
+  },
+  {
+   "name": "Toolroom Records",
+   "count": 64
+  },
+  {
+   "name": "BPitch Control",
+   "count": 63
+  },
+  {
+   "name": "Compost Records",
+   "count": 63
+  }
+ ],
+ "djs": [
+  {
+   "name": "Marcin Czubala",
+   "count": 106
+  },
+  {
+   "name": "Alex Niggemann",
+   "count": 97
+  },
+  {
+   "name": "João Maria",
+   "count": 96
+  },
+  {
+   "name": "Bodj",
+   "count": 95
+  },
+  {
+   "name": "Double Dash",
+   "count": 92
+  },
+  {
+   "name": "Mike Gibbs",
+   "count": 92
+  },
+  {
+   "name": "Darch",
+   "count": 91
+  },
+  {
+   "name": "Ale Reis",
+   "count": 90
+  },
+  {
+   "name": "Beda",
+   "count": 89
+  },
+  {
+   "name": "Lago",
+   "count": 89
+  }
+ ],
+ "updated": "2026-12-05"
+}

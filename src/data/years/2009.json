@@ -1,0 +1,375 @@
+{
+ "year": 2009,
+ "total": 57942,
+ "onSpotify": 23752,
+ "folded": 0,
+ "playlists": [
+  {
+   "name": "RA: 2009",
+   "id": "7eBR5pOVRZuK2olyNLPkzH"
+  },
+  {
+   "name": "RA: 2009 (2)",
+   "id": "5BDhJijJ2RifpHV5SndGsT"
+  },
+  {
+   "name": "RA: 2009 (3)",
+   "id": "2FyOmhvml4tV5et5prlpEb"
+  }
+ ],
+ "topArtists": [
+  {
+   "name": "DJ Sneak",
+   "count": 79
+  },
+  {
+   "name": "Depeche Mode",
+   "count": 52
+  },
+  {
+   "name": "Yakine",
+   "count": 44
+  },
+  {
+   "name": "DJ Dandi & Ugo",
+   "count": 43
+  },
+  {
+   "name": "Livio & Roby",
+   "count": 42
+  },
+  {
+   "name": "Jay Tripwire",
+   "count": 41
+  },
+  {
+   "name": "A.Paul",
+   "count": 40
+  },
+  {
+   "name": "Hector Couto",
+   "count": 40
+  },
+  {
+   "name": "Basti Grub",
+   "count": 37
+  },
+  {
+   "name": "René Breitbarth",
+   "count": 37
+  },
+  {
+   "name": "Umek",
+   "count": 35
+  },
+  {
+   "name": "Butch",
+   "count": 34
+  },
+  {
+   "name": "Luca M",
+   "count": 34
+  },
+  {
+   "name": "Michael Jackson",
+   "count": 34
+  },
+  {
+   "name": "Moonbeam",
+   "count": 34
+  },
+  {
+   "name": "Ramon Tapia",
+   "count": 34
+  },
+  {
+   "name": "Robert Hood",
+   "count": 34
+  },
+  {
+   "name": "Tom Ellis",
+   "count": 34
+  },
+  {
+   "name": "Jeff Mills",
+   "count": 33
+  },
+  {
+   "name": "Mirco Violi",
+   "count": 33
+  }
+ ],
+ "breakthroughs": [
+  {
+   "name": "Hector Couto",
+   "count": 40
+  },
+  {
+   "name": "Dirty Culture",
+   "count": 32
+  },
+  {
+   "name": "Bitch Bros",
+   "count": 29
+  },
+  {
+   "name": "Major Lazer",
+   "count": 29
+  },
+  {
+   "name": "JoTTo",
+   "count": 25
+  },
+  {
+   "name": "Loko",
+   "count": 25
+  },
+  {
+   "name": "Guti",
+   "count": 23
+  },
+  {
+   "name": "Leon",
+   "count": 23
+  },
+  {
+   "name": "Acumen",
+   "count": 22
+  },
+  {
+   "name": "Fever Ray",
+   "count": 22
+  }
+ ],
+ "remixShare": 30.1,
+ "remixShareBefore": 29.7,
+ "picks": [
+  {
+   "name": "Subb-an - Opium",
+   "spotify": "2cai9YeBOxi94xCBQUffeR"
+  },
+  {
+   "name": "Ultrakurt - House A Courre",
+   "spotify": "70wU4XkH8rssEMrawwTWqd"
+  },
+  {
+   "name": "RifRaf & Shades Of Gray - Audio Chip (Hirtenfellner remix)",
+   "spotify": "40HAnDtWbL8TLpZuNwhaT1"
+  },
+  {
+   "name": "Depeche Mode - Wrong",
+   "spotify": "1EpjMVaoloW4sLIdfVD6P8"
+  },
+  {
+   "name": "Dani Casarano & Felipe Valenzuela - La Tulipe",
+   "spotify": "5DWOmyJ8EcBEdpsKNYSU7M"
+  },
+  {
+   "name": "2000F & J Kamata - You Don't Know What Love Is",
+   "spotify": "17Hl3BrbmA3sqarli9ITUx"
+  },
+  {
+   "name": "Lowtec - A1 Untitled",
+   "spotify": "2qiJHAqPgIU7RbyvN8ztEZ"
+  },
+  {
+   "name": "Butane - Mutation (Sety Circus Mix)",
+   "spotify": "780ZZ0Bw6LJWmtCZ66scJW"
+  },
+  {
+   "name": "DJ Bertrand - Fuckin' Filter (Ivan's Cube Cleaning Dub)",
+   "spotify": "2XivwIkL86RpltGVlPldlY"
+  },
+  {
+   "name": "Moving Cities - Crazy Games",
+   "spotify": "7ufO9M83o9JrSNEhB6nyJf"
+  }
+ ],
+ "mostCharted": [
+  {
+   "name": "NUfrequency feat. Ben Onono - Fallen Hero (Motor City Drum Ensemble remix)",
+   "spotify": "6wQ6cuZ2D6vMYzHTIY3kXS",
+   "timesCharted": 346
+  },
+  {
+   "name": "Oxia - Whole Life",
+   "spotify": "1Vvf0vr7dlKs5wyQeiXvW7",
+   "timesCharted": 224
+  },
+  {
+   "name": "Santos - Hold Home",
+   "spotify": "1xdExyGSA6eTEHhRbSi9kb",
+   "timesCharted": 214
+  },
+  {
+   "name": "Alex Celler - La Palma",
+   "spotify": "3eS6HpuEkczuCmQSOepk94",
+   "timesCharted": 199
+  },
+  {
+   "name": "Matthias Meyer - Infinity",
+   "spotify": "5JqkNvz7lGjyhO6NHr4SRT",
+   "timesCharted": 199
+  },
+  {
+   "name": "Coyu & Edu Imbernon - El Baile Aleman",
+   "spotify": "4dWWLJFlupCw23cZCvNFi6",
+   "timesCharted": 194
+  },
+  {
+   "name": "Joris Voorn - Sweep the Floor",
+   "spotify": "507qvBfBKw6A46oQKVWGwc",
+   "timesCharted": 188
+  },
+  {
+   "name": "Anthea & Alex Celler - The Playmaker (Dyed Soundorom Cougar remix)",
+   "spotify": null,
+   "timesCharted": 181
+  },
+  {
+   "name": "Sandy Huner - Rare Tap (2000 And One Cut)",
+   "spotify": "0kIEJKSAMW6PldP0oEw5GT",
+   "timesCharted": 180
+  },
+  {
+   "name": "Wax - 20002",
+   "spotify": null,
+   "timesCharted": 164
+  },
+  {
+   "name": "STL - Silent State",
+   "spotify": "2HVjYiTKyegfQF2FqixzOZ",
+   "timesCharted": 160
+  },
+  {
+   "name": "Super Flu - Shine",
+   "spotify": "67FzGWAxprRtNwz0rBjX9X",
+   "timesCharted": 160
+  },
+  {
+   "name": "Lemos - Kalooo",
+   "spotify": "5ec4BATFEM1lK31IDk21mk",
+   "timesCharted": 159
+  },
+  {
+   "name": "Johnny D - Point Of No Return",
+   "spotify": "6Chq96ymxuRc6yBW32UZNC",
+   "timesCharted": 157
+  },
+  {
+   "name": "Tony Lionni - Found a Place",
+   "spotify": "79FwC0SxThSdlPhhUhMLtc",
+   "timesCharted": 154
+  },
+  {
+   "name": "Reboot - Enjoy Music",
+   "spotify": "2CjIONFYy8ZwVGXA5gxAlb",
+   "timesCharted": 149
+  },
+  {
+   "name": "Sebo K & Metro - Saxtrack (Reboot Twisted Fist remix)",
+   "spotify": null,
+   "timesCharted": 148
+  },
+  {
+   "name": "Soundstream - All Night",
+   "spotify": "5aUmuq6558VklXn7ccDEgs",
+   "timesCharted": 147
+  },
+  {
+   "name": "Nick Curly - Pujante",
+   "spotify": "5QFRAQ9ngSxXj8oXvdks9C",
+   "timesCharted": 145
+  },
+  {
+   "name": "Nina Kraviz - Pain In The Ass",
+   "spotify": "5WsDRf1ldzeP97rs7lhSDi",
+   "timesCharted": 145
+  }
+ ],
+ "labels": [
+  {
+   "name": "Plastic City",
+   "count": 99
+  },
+  {
+   "name": "Resopal Schallware",
+   "count": 98
+  },
+  {
+   "name": "Autist",
+   "count": 91
+  },
+  {
+   "name": "Italo Business",
+   "count": 90
+  },
+  {
+   "name": "Kompakt",
+   "count": 80
+  },
+  {
+   "name": "Compost Records",
+   "count": 79
+  },
+  {
+   "name": "Nice & Nasty",
+   "count": 78
+  },
+  {
+   "name": "Rebirth",
+   "count": 78
+  },
+  {
+   "name": "M-nus",
+   "count": 76
+  },
+  {
+   "name": "Get Physical Music",
+   "count": 74
+  }
+ ],
+ "djs": [
+  {
+   "name": "Thomas Stieler",
+   "count": 93
+  },
+  {
+   "name": "Afrosoulvisions",
+   "count": 92
+  },
+  {
+   "name": "Mike Gibbs",
+   "count": 92
+  },
+  {
+   "name": "Hebbo",
+   "count": 90
+  },
+  {
+   "name": "Ale Reis",
+   "count": 88
+  },
+  {
+   "name": "Lago",
+   "count": 88
+  },
+  {
+   "name": "Maher Daniel",
+   "count": 87
+  },
+  {
+   "name": "Boris Krieger",
+   "count": 85
+  },
+  {
+   "name": "Erasmus & Krieger",
+   "count": 84
+  },
+  {
+   "name": "Mosta",
+   "count": 83
+  }
+ ],
+ "updated": "2026-12-05"
+}
